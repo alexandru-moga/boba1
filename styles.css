@@ -1,0 +1,14 @@
+.image1 {
+    width: 500px;
+}
+
+.image2 {
+    width: 500px;
+}
+
+body {
+    text-align: center;
+    font-family: "Arial";
+    background: rgb(216, 215, 130);
+    color: rgb(255, 0, 0);
+}
